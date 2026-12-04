@@ -1,3 +1,7 @@
+//name=zaid vhora
+//institite=ddu
+//roll no=it097
+//batch=f1
 //Generate a result table which consists of student id, student name, marks of three subjects and total marks. Write a program which takes input for ten student and 
 displays result table. Also display student information separately who got the highest total.
 #include <stdio.h>
