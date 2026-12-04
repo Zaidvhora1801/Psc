@@ -1,3 +1,7 @@
+//name=zaid vhora
+//institite=ddu
+//roll no=it097
+//batch=f1
 //WAP to determine whether input num. is odd or even. Display appropriate message.
 
 #include <stdio.h>
