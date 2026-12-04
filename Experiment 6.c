@@ -1,3 +1,7 @@
+//name=zaid vhora
+//institite=ddu
+//roll no=it097
+//batch=f1
 //WAP that will read two strings(w/o using strcmp() function)
 //If given two strings are same then print "Given strings are same"
 //If given two strings are not same then print "Given strings are not same"
